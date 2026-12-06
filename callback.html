@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>OAuth callback</title></head>
+<body>
+<p id="s">reading…</p>
+<pre id="u"></pre>
+<script>
+var q = new URLSearchParams(location.search);
+document.getElementById('u').textContent = location.href;
+document.getElementById('s').textContent = q.get('code') ? 'code received' : (q.get('error') ? 'error: ' + q.get('error') : 'no code');
+</script>
+</body>
+</html>
